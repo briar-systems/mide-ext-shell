@@ -2,5 +2,6 @@ id      = "shell"
 name    = "Shell"
 version = "0.1.0"
 about   = "Shell: coloring, the language server, run and format"
+mide    = "0.3.0"
 api     = 1
 runs    = ["bash-language-server", "shfmt", "bash"]
